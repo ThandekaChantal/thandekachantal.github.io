@@ -486,30 +486,22 @@ The user stories and tasks provided our team with a clearer understanding of the
 This activity taught me that understanding the user is an essential part of software development. A system can contain technically impressive features but still fail to solve the problem it was designed for if the developers do not understand the users' needs. I also learned that breaking requirements into smaller tasks makes project work easier to plan, assign and monitor. In future projects, I would place even greater emphasis on making user stories specific and ensuring that each one has clear acceptance criteria so that the development team can determine when a feature has been completed successfully.
 
 
-<a name="evidence-product-backlog"></a>
-
-#### 📊 Product Backlog
-
-<a name="evidence-product-backlog"></a>
 
 #### 📊 Product Backlog
 
 The GoClean Product Backlog documents the features, requirements and activities identified by our team for the development of the laundry pickup and delivery application. It provided an organised overview of the work required and helped us identify the functionality that needed to be considered throughout the project.
 
 **Product Backlog Video Demonstration**
-
-The video below provides a walkthrough of the GoClean Product Backlog, showing the documented requirements and the way the project work was organised.
-
-<div style="width:100%; max-width:850px; margin:20px auto; text-align:center;">
-  <video controls preload="metadata" style="width:100%; height:auto; border-radius:10px; border:1px solid #ddd;">
+<div style="width:100%; max-width:900px; margin:20px auto;">
+  <video controls preload="metadata"
+         style="width:100%; display:block; border-radius:10px;">
     <source src="Product.mp4" type="video/mp4">
-    Your browser does not support HTML video playback.
-    <a href="Product.mp4">Watch the Product Backlog video</a>
+    Your browser does not support HTML video.
   </video>
-  <p><em>Video: Walkthrough of the GoClean Product Backlog.</em></p>
+  <p style="text-align:center;">
+    <em>GoClean Product Backlog Walkthrough</em>
+  </p>
 </div>
-
-[▶️ Open the Product Backlog video separately](Product.mp4)
 
 **⭐ STAR REFLECTION**
 
