@@ -490,7 +490,7 @@ This activity taught me that understanding the user is an essential part of soft
 
 #### 📊 Product Backlog
 
-[![GoClean product backlog](product.mp4)](product.mp4)
+[![GoClean product backlog](Product.mp4)](Product.mp4)
 
 <sub>Watch the video/sub>
 **Situation:**
