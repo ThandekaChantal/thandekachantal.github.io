@@ -427,15 +427,15 @@ I learned that a team charter is not simply a document that needs to be complete
 
 **Evidence:**
 
-![Agile Team Charter page 1: vision, mission and success definition](images/agile-team-charter-1.png)
+![Agile Team Charter page 1: vision, mission and success definition](agile-team-charter-1.png)
 
-![Agile Team Charter page 2: service, roles and responsibilities](images/agile-team-charter-2.png)
+![Agile Team Charter page 2: service, roles and responsibilities](agile-team-charter-2.png)
 
-![Agile Team Charter page 3: roles, values and principles](images/agile-team-charter-3.png)
+![Agile Team Charter page 3: roles, values and principles](agile-team-charter-3.png)
 
-![Agile Team Charter page 4: communication plan](images/agile-team-charter-4.png)
+![Agile Team Charter page 4: communication plan](agile-team-charter-4.png)
 
-![Agile Team Charter page 5: conclusion and references](images/agile-team-charter-5.png)
+![Agile Team Charter page 5: conclusion and references](agile-team-charter-5.png)
 
 *Screenshots of the Agile Team Charter created for the GoClean project.*
 
@@ -579,21 +579,21 @@ I also realised that planning alone does not guarantee successful completion. Te
 
 **Week 1: 21–24 July 2026**
 
-![Agile logbook week 1, page 1](images/agile-logbook-week-1-page-1.png)
+![Agile logbook week 1, page 1](agile-logbook-week-1-page-1.png)
 
-![Agile logbook week 1, page 2](images/agile-logbook-week-1-page-2.png)
+![Agile logbook week 1, page 2](agile-logbook-week-1-page-2.png)
 
 **Week 2: 28–31 July 2026**
 
-![Agile logbook week 2, page 1](images/agile-logbook-week-2-page-1.png)
+![Agile logbook week 2, page 1](agile-logbook-week-2-page-1.png)
 
-![Agile logbook week 2, page 2](images/agile-logbook-week-2-page-2.png)
+![Agile logbook week 2, page 2](agile-logbook-week-2-page-2.png)
 
 **Week 3: 4–7 August 2026**
 
-![Agile logbook week 3, page 1](images/agile-logbook-week-3-page-1.png)
+![Agile logbook week 3, page 1](agile-logbook-week-3-page-1.png)
 
-![Agile logbook week 3, page 2](images/agile-logbook-week-3-page-2.png)
+![Agile logbook week 3, page 2](agile-logbook-week-3-page-2.png)
 
 **Situation:**
 
