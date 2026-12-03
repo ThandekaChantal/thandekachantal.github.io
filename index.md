@@ -544,11 +544,12 @@ Overall, this activity strengthened my understanding of Agile planning, requirem
 
 **Evidence: Product Backlog**
 
-The following screenshot provides additional visual evidence of the GoClean Product Backlog and its documented development activities.
+The following screenshot provides evidence of our prioritised GoClean product backlog.
 
 ![GoClean Product Backlog](product-backlog.png)
 
-*Figure 1: Screenshot of the GoClean Product Backlog.*
+*Figure: GoClean Product Backlog showing the planned project tasks and requirements.*
+
 
 
 #### 🏃 Sprint Backlog
