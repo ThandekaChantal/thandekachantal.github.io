@@ -484,7 +484,289 @@ The user stories and tasks provided our team with a clearer understanding of the
 
 This activity taught me that understanding the user is an essential part of software development. A system can contain technically impressive features but still fail to solve the problem it was designed for if the developers do not understand the users' needs. I also learned that breaking requirements into smaller tasks makes project work easier to plan, assign and monitor. In future projects, I would place even greater emphasis on making user stories specific and ensuring that each one has clear acceptance criteria so that the development team can determine when a feature has been completed successfully.
 
+### Project User Stories and Functional Requirements
 
+The following user stories describe the key functionality planned for the GoClean laundry pickup and delivery application. Each story identifies a user need, explains the purpose of the functionality and breaks the requirement into smaller activities that can be managed by the development team.
+
+#### 1. Customer Registration and Account Access
+
+**User Story**
+
+As a new customer, I want to create an account and log into the application so that I can access the services offered by GoClean.
+
+**Purpose:** Allow customers to access the application through their own accounts.
+
+**Acceptance Criteria:**
+- Customers can enter their account details.
+- Required registration information is validated.
+- Registered customers can access their accounts.
+- Incorrect login information is handled appropriately.
+
+**Development Tasks:**
+- **Task 1: Interface Design** – Design registration and login screens.
+- **Task 2: Backend Development** – Implement the account registration and authentication functionality.
+- **Task 3: Database** – Organise the storage of customer account information.
+- **Task 4: Quality Assurance** – Check form validation, login behaviour and account access.
+
+#### 2. Password Recovery
+
+**User Story**
+
+As a customer who cannot remember my password, I want a way to recover access to my account so that I can continue using GoClean.
+
+**Purpose:** Provide customers with a way to regain access when they experience login difficulties.
+
+**Acceptance Criteria:**
+- Customers can request password recovery.
+- The system provides appropriate instructions.
+- Invalid recovery requests are handled correctly.
+- Password changes are handled securely.
+
+**Development Tasks:**
+- **Task 1: Interface Design** – Design the password recovery interface.
+- **Task 2: Backend Development** – Implement the recovery process.
+- **Task 3: Database** – Support the necessary account updates.
+- **Task 4: Quality Assurance** – Check the recovery process and validation.
+
+#### 3. Laundry Service Selection
+
+**User Story**
+
+As a customer, I want to view and select available laundry services so that I can choose an option that meets my needs.
+
+**Purpose:** Help customers understand the services offered before making an order.
+
+**Acceptance Criteria:**
+- Available services are displayed clearly.
+- Customers can identify the service they want.
+- Service information is easy to understand.
+- The selected service can be associated with an order.
+
+**Development Tasks:**
+- **Task 1: Interface Design** – Create a clear service selection layout.
+- **Task 2: Backend Development** – Support the retrieval and handling of service information.
+- **Task 3: Database** – Organise service information where required.
+- **Task 4: Quality Assurance** – Check service information and selection behaviour.
+
+#### 4. Laundry Order Placement
+
+**User Story**
+
+As a customer, I want to submit a laundry order so that I can request the laundry service I need.
+
+**Purpose:** Allow customers to communicate their laundry requirements through the application.
+
+**Acceptance Criteria:**
+- Customers can enter the required order information.
+- Required fields are validated.
+- Order information is handled correctly.
+- Customers receive appropriate feedback after submitting an order.
+
+**Development Tasks:**
+- **Task 1: Interface Design** – Design the order placement form.
+- **Task 2: Backend Development** – Implement the processing of submitted orders.
+- **Task 3: Database** – Organise the storage of order information.
+- **Task 4: Quality Assurance** – Check form validation and order submission.
+
+#### 5. Order Tracking
+
+**User Story**
+
+As a customer who has submitted a laundry order, I want to view its progress so that I can understand the current status of my request.
+
+**Purpose:** Improve communication and visibility throughout the order process.
+
+**Acceptance Criteria:**
+- Customers can access relevant order information.
+- The order status is displayed clearly.
+- The displayed information corresponds to the correct order.
+- Customers can understand the different order stages.
+
+**Development Tasks:**
+- **Task 1: Interface Design** – Design an understandable order status display.
+- **Task 2: Backend Development** – Implement the retrieval of order status information.
+- **Task 3: Database** – Support the storage and updating of order statuses.
+- **Task 4: Quality Assurance** – Check that the correct order information and statuses are displayed.
+
+#### 6. Customer Profile Management
+
+**User Story**
+
+As a registered customer, I want to view and update my personal information so that my account details remain accurate.
+
+**Purpose:** Give customers control over their account information.
+
+**Acceptance Criteria:**
+- Customers can view their stored information.
+- Editable fields accept valid information.
+- Changes are saved correctly.
+- Appropriate feedback is provided after an update.
+
+**Development Tasks:**
+- **Task 1: Interface Design** – Design the customer profile page.
+- **Task 2: Backend Development** – Implement profile retrieval and update functionality.
+- **Task 3: Database** – Manage customer information and updates.
+- **Task 4: Quality Assurance** – Check input validation and saved profile changes.
+
+#### 7. Customer Logout
+
+**User Story**
+
+As a logged-in customer, I want to log out of my account so that my account is not left accessible when I finish using the application.
+
+**Purpose:** Support responsible account access and protect customer sessions.
+
+**Acceptance Criteria:**
+- A logged-in customer can access the logout option.
+- The logout action ends the active session.
+- The customer is redirected appropriately.
+- Restricted account pages are not accessible without authentication.
+
+**Development Tasks:**
+- **Task 1: Interface Design** – Include a visible logout option.
+- **Task 2: Backend Development** – Implement session termination.
+- **Task 3: Application Logic** – Ensure authenticated pages require an appropriate session.
+- **Task 4: Quality Assurance** – Check logout behaviour and access after logout.
+
+#### 8. Service Pricing and Packages
+
+**User Story**
+
+As a potential customer, I want to view the available laundry prices and packages so that I can understand the costs before choosing a service.
+
+**Purpose:** Make service pricing understandable and accessible to customers.
+
+**Acceptance Criteria:**
+- Pricing information is presented clearly.
+- Customers can identify the available packages.
+- Prices are displayed consistently.
+- Information is readable on different screen sizes.
+
+**Development Tasks:**
+- **Task 1: Interface Design** – Create a clear pricing and package layout.
+- **Task 2: Backend Development** – Support the management of pricing information where required.
+- **Task 3: Database** – Organise pricing information if stored in the database.
+- **Task 4: Quality Assurance** – Check the accuracy and presentation of displayed prices.
+
+#### 9. Administrative Management
+
+**User Story**
+
+As an administrator, I want to manage relevant application information and customer orders so that GoClean's services can be organised effectively.
+
+**Purpose:** Support the management of the application's operational information.
+
+**Acceptance Criteria:**
+- Administrative functions are available to authorised users.
+- Relevant customer and order information can be accessed.
+- Administrative actions are handled correctly.
+- Access to administrative functionality is controlled.
+
+**Development Tasks:**
+- **Task 1: Interface Design** – Plan the administrative interface.
+- **Task 2: Backend Development** – Implement the required administrative operations.
+- **Task 3: Database** – Support the retrieval and management of relevant records.
+- **Task 4: Quality Assurance** – Check administrative functionality and access restrictions.
+
+#### 10. Customer Support and Communication
+
+**User Story**
+
+As a customer who needs assistance, I want to access contact or support information so that I can communicate with GoClean when I have a question.
+
+**Purpose:** Make it easier for customers to find assistance when using the application.
+
+**Acceptance Criteria:**
+- Contact information is easy to locate.
+- Available communication options are clearly presented.
+- Contact links direct users to the appropriate destination.
+- Contact information is displayed correctly.
+
+**Development Tasks:**
+- **Task 1: Interface Design** – Create a visible contact or support section.
+- **Task 2: Application Development** – Implement the available contact functionality.
+- **Task 3: Content Management** – Ensure contact information is accurate.
+- **Task 4: Quality Assurance** – Check links and contact information.
+
+#### 11. Application Testing and Quality Assurance
+
+**User Story**
+
+As a project team member responsible for quality assurance, I want to evaluate the application's functionality so that potential issues can be identified before the system is presented to users.
+
+**Purpose:** Ensure that the application is evaluated against its intended requirements.
+
+**Acceptance Criteria:**
+- Important application features are checked.
+- Input validation is evaluated.
+- Unexpected behaviour is identified and documented.
+- Testing findings can be communicated to the development team.
+
+**Development Tasks:**
+- **Task 1: Test Planning** – Identify the features and requirements that need to be evaluated.
+- **Task 2: Test Preparation** – Prepare suitable test scenarios.
+- **Task 3: Test Execution** – Check application behaviour against expected results.
+- **Task 4: Reporting** – Record findings and communicate issues requiring attention.
+
+#### 12. Website Deployment and Accessibility
+
+**User Story**
+
+As a potential customer, I want to access GoClean through a public website so that I can view the application without needing access to the development team's computers.
+
+**Purpose:** Make the application accessible outside the local development environment.
+
+**Acceptance Criteria:**
+- The website can be accessed through its public URL.
+- The deployed application loads correctly.
+- The main interface is accessible to visitors.
+- The live version can be reviewed independently of the development environment.
+
+**Development Tasks:**
+- **Task 1: Preparation** – Prepare the application for deployment.
+- **Task 2: Deployment** – Make the application available through its hosting platform.
+- **Task 3: Verification** – Access the public website and check its availability.
+- **Task 4: Quality Assurance** – Review the deployed application and identify any visible issues.
+
+---
+
+### Reflection: Developing User Stories and Breaking Down Requirements
+
+**Situation:**
+
+During the GoClean project, our team needed to translate our initial project idea into requirements that could guide the development of the application. We initially had activities and technical tasks recorded in our planning documentation. However, following feedback from our lecturer on 24 July, we recognised that some of our entries described what developers needed to do rather than what the actual users wanted to achieve.
+
+This helped us understand that a software project should be planned around the needs of its intended users, rather than focusing exclusively on technical implementation.
+
+**Task:**
+
+My responsibility was to contribute to improving the way our team documented the application's requirements. We needed to make the user stories clearer, organise the associated development tasks and ensure that the requirements reflected the purpose of the GoClean application.
+
+As the team's Tester (QA), I also needed to understand the expected behaviour of the different features because these requirements would provide a reference point when evaluating the application's functionality.
+
+**Action:**
+
+I worked with the user story format to describe functionality from the perspective of the intended user. Each story followed the structure of identifying who the user was, what they wanted to accomplish and why that functionality was important.
+
+I also considered how each requirement could be divided into smaller activities, including interface design, backend development, database considerations and quality assurance. This made the requirements easier to understand and demonstrated how a single user need could involve several different development responsibilities.
+
+For example, a customer placing a laundry order would require more than simply displaying an order form. The application would also need to handle the submitted information, process the order and provide appropriate feedback. From a testing perspective, these activities would need to be evaluated to determine whether the feature behaved as expected.
+
+I learned to look at requirements from both the customer's perspective and the development team's perspective. This helped me understand the connection between user stories, development tasks and testing activities.
+
+**Result:**
+
+The revised approach provided a clearer structure for describing the intended functionality of GoClean. It helped demonstrate the purpose behind individual features and provided a more organised breakdown of the work required to develop them.
+
+The activity also improved my understanding of how requirements documentation supports communication between team members. Instead of looking at isolated technical tasks, the team could consider how its work contributed to solving a particular user problem.
+
+**What I Learned:**
+
+I learned that good user stories should communicate a meaningful user need and explain the value of the functionality being developed. I also learned that requirements need to be sufficiently clear before development and testing can be carried out effectively.
+
+This experience improved my understanding of requirements analysis, task breakdown and the relationship between software development and quality assurance. In future projects, I would pay closer attention to writing specific user stories, defining measurable acceptance criteria and ensuring that each development task can be connected to an actual requirement.
+
+Overall, this activity helped me understand that successful software development begins with understanding the people who will use the system. It also showed me how clear requirements make collaboration, planning and testing more effective.
 
 #### 📊 Product Backlog
 
