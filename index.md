@@ -490,9 +490,9 @@ This activity taught me that understanding the user is an essential part of soft
 
 #### 📊 Product Backlog
 
-[![GoClean product backlog](product-backlog.png)](product-backlog.png)
+[![GoClean product backlog](product.mp4)](product.mp4)
 
-<sub>👆 Click the screenshot to open it full size</sub>
+<sub>Watch the video/sub>
 **Situation:**
 
 After identifying the requirements of GoClean, our team needed a structured way to organise all the functionality and work required for the project. We could not approach development by randomly choosing features to work on. We needed a central list that would help us understand what needed to be developed and provide an overview of the project's requirements.
