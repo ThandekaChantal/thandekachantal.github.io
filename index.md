@@ -377,21 +377,48 @@ For better viewing of screenshots, project evidence and supporting documentation
 
 <a name="evidence-charter"></a>
 
-#### 🤝 Agile Team Charter
+### 1. Agile Team Charter
 
-[📄 Open the Agile Team Charter (PDF)](Agile_Team_Charter_GoClean%20%281%29.pdf)
+**Situation:**
 
-> **⭐ REFLECTION**
->
-> 🎬 **Situation** · After our lecturer's feedback we dropped the clinic booking idea for GoClean, and our team of five needed ground rules.
->
-> 🎯 **Task** · Agree on our purpose, roles and values, with my role as Tester (QA) clearly written down.
->
-> 🛠️ **Action** · We wrote the charter together: mission, success definition, roles, core values, and a communication plan.
->
-> 🏆 **Result** · Everyone knew their job from day one. Rules agreed early saved us from confusion later.
+At the beginning of our GoClean project, our group needed to establish a clear understanding of the project, its purpose, and how we would work together as an Agile development team. We were initially considering a clinic booking system, but after receiving feedback from our lecturer, we decided to change our project direction and develop GoClean, an affordable laundry pickup and delivery application. This change meant that we needed to establish a shared understanding of our new project goals, responsibilities, communication methods and expectations.
 
-<a name="evidence-user-stories"></a>
+**Task:**
+
+My responsibility was to contribute to the development of the Agile Team Charter by helping establish the foundation for effective teamwork. The charter needed to communicate our project objectives, define team expectations, establish responsibilities and provide guidelines for how we would collaborate throughout the development process. It was important that every team member understood the direction of the project and the standards we expected from one another.
+
+**Action:**
+
+I participated in the team's discussions about the purpose and direction of GoClean and contributed to establishing the expectations that would guide our collaboration. We used the Agile Team Charter to document our shared project vision, team responsibilities, communication expectations and working agreements.
+
+During this process, I recognised that a successful software project requires more than simply writing code. Team members need to understand their individual responsibilities while remaining accountable to the group. I also learned the importance of discussing changes openly, especially when the original project idea needed to be replaced. Instead of allowing the change in direction to create confusion, we used the charter to establish a common understanding of what we wanted to achieve.
+
+**Result:**
+
+The Agile Team Charter gave our group a documented foundation for working together on GoClean. It helped establish expectations and provided a reference point for our teamwork throughout the project. This experience improved my understanding of Agile teamwork, shared accountability and the importance of planning before beginning software development.
+
+**Reflection:**
+
+I learned that a team charter is not simply a document that needs to be completed for an assignment. It is an important agreement that helps prevent misunderstandings and gives team members a shared sense of direction. I also realised that flexibility is an important part of software development because project requirements and ideas can change after feedback. In future projects, I would encourage the team to review its charter regularly to ensure that responsibilities and expectations remain relevant as the project develops.
+
+**Evidence:**
+
+![Agile Team Charter page 1: vision, mission and success definition](images/agile-team-charter-1.png)
+
+![Agile Team Charter page 2: service, roles and responsibilities](images/agile-team-charter-2.png)
+
+![Agile Team Charter page 3: roles, values and principles](images/agile-team-charter-3.png)
+
+![Agile Team Charter page 4: communication plan](images/agile-team-charter-4.png)
+
+![Agile Team Charter page 5: conclusion and references](images/agile-team-charter-5.png)
+
+*Screenshots of the Agile Team Charter created for the GoClean project.*
+
+[📄 Open the full Agile Team Charter (PDF)](Agile_Team_Charter_GoClean%20%281%29.pdf)
+
+
+
 
 #### 📋 User Stories and Tasks
 
