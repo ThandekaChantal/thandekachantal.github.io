@@ -405,14 +405,13 @@ Overall, this experience strengthened my understanding of how software moves fro
 
 The following screenshots provide visual evidence of the deployed GoClean application. They demonstrate the website's public-facing interface and show the application as it appears when accessed through its live URL.
 
-![GoClean Website Screenshot 1](images/goclean1.png)
+![GoClean Website Screenshot 1](goclean1.png)
 
-*Figure 1: Screenshot of the GoClean live website.*
+*Figure 1: GoClean homepage showing the main navigation and laundry service introduction.*
 
-![GoClean Website Screenshot 2](images/goclean2.png)
+![GoClean Website Screenshot 2](goclean2.png)
 
-*Figure 2: Additional screenshot showing the GoClean application interface.*
-
+*Figure 2: Additional screenshot of the GoClean application.*
 **Live Website:** [Visit the GoClean Application](https://go-clean-one.vercel.app/)
 
 ###  Agile Team Charter
