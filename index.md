@@ -357,27 +357,51 @@ For better viewing of screenshots, project evidence and supporting documentation
 
 ### ⭐ Evidence & STAR Reflections
 
-<!-- ✏️ EDIT ME: the STAR lines below are written from what our team did together and my QA role. Add anything personal you did. -->
-
 <a name="evidence-website"></a>
 
+**⭐ STAR REFLECTION**
 #### 🌐 GoClean Website
+**Situation:**
 
-[🌐 Open the live site](https://go-clean-one.vercel.app/)
+During the development of our GoClean project, our application initially ran within our development environment on our laptops. Although this allowed the team to work on and access the application during development, it meant that people outside the group could not easily access or experience the system. We recognised that making the application publicly accessible would be an important step towards demonstrating our work and allowing the project to be viewed beyond our individual development environments.
 
-> **⭐ REFLECTION**
->
-> 🎬 **Situation** · GoClean only ran on our laptops, so nobody outside the team could try it.
->
-> 🎯 **Task** · Get it live on a public link so anyone could use it.
->
-> 🛠️ **Action** · The team deployed the app online on Vercel. As Tester (QA), I tried the live version and checked that it worked.
->
-> 🏆 **Result** · GoClean is now live at one link, and testing something real beats testing on a laptop.
+**Task:**
 
-<a name="evidence-charter"></a>
+Our team's objective was to make the GoClean application accessible through a public website link. This involved deploying the application online so that users could access it without needing to run the project directly from a team member's computer.
 
-### 1. Agile Team Charter
+My role in the project was Tester (QA). From my perspective, it was important to understand how the application behaved once it was available online and to check that the publicly accessible version could be accessed and used as expected.
+
+**Action:**
+
+As a team, we used Vercel to deploy the GoClean application and make it accessible through a public URL. This gave the project an online presence and provided a convenient way for people to view the application without needing access to our local development environments.
+
+As the Tester (QA), I accessed the deployed version of the application and checked that it was available online and that its functionality could be experienced through the live website. This gave me an opportunity to consider the application from a user's perspective rather than only viewing it within the development environment.
+
+I also developed a better understanding of the difference between running an application locally and making it available online. A system may appear to work during development, but deployment introduces another stage where the team needs to consider accessibility and whether the application can be reached outside the development environment.
+
+This experience helped me appreciate the importance of quality assurance beyond the development stage. Testing should not only focus on the application while it is being built but should also consider the version that users will actually access.
+
+**Result:**
+
+The GoClean application was successfully made available through a public Vercel link:
+
+https://go-clean-one.vercel.app/
+
+This allowed the team to share the application more easily and gave others an opportunity to view the project online. It also provided me with practical exposure to accessing and checking a deployed application rather than working exclusively with a locally running system.
+
+**Reflection:**
+
+This experience taught me that completing the development of an application is not necessarily the end of the software development process. Making a system accessible to its intended users is another important part of delivering a software product.
+
+I gained a better understanding of deployment and how platforms such as Vercel can be used to make web applications publicly accessible. Although I was not solely responsible for deploying the application, participating in the process helped me understand how deployment fits into the overall software development lifecycle.
+
+From a quality assurance perspective, I also learned that testing a live application provides a different perspective from testing within a local development environment. Users interact with the deployed version, so it is important to consider whether they can access the application and whether it behaves as expected.
+
+In future projects, I would like to become more involved in the deployment process and develop my understanding of hosting, environment configuration and post-deployment testing. I would also like to follow a more structured testing approach by documenting test cases, expected results and actual results when evaluating a live application.
+
+Overall, this experience strengthened my understanding of how software moves from a development environment to a publicly accessible product. It also reinforced the importance of collaboration between developers and testers in delivering a system that people can access and use.
+
+###  Agile Team Charter
 
 **Situation:**
 
@@ -422,17 +446,31 @@ I learned that a team charter is not simply a document that needs to be complete
 
 #### 📋 User Stories and Tasks
 
-[📋 Open our Trello board](https://trello.com/b/Ia2c4Am0/goclean-app)
 
-> **⭐ REFLECTION**
->
-> 🎬 **Situation** · Our lecturer said our tasks sounded like developer chores, not real user needs.
->
-> 🎯 **Task** · Rewrite tasks as user stories: "As a user, I want to ... so that ...".
->
-> 🛠️ **Action** · We rewrote the backlog from the customer's point of view and updated the Trello board.
->
-> 🏆 **Result** · We could finally see what customers need, which also made it clearer what I had to test.
+**Situation:**
+
+Once our team had established the purpose of GoClean, we needed to identify what users would expect from the application. GoClean was designed as an affordable laundry pickup and delivery solution, so it was important to consider the needs of the people who would use the system. We needed to move beyond describing the application as a general idea and begin identifying the functionality that would make it useful to its intended users.
+
+**Task:**
+
+My responsibility as a team member was to contribute to the planning process by helping the group identify and organise user requirements into user stories and tasks. These user stories needed to describe the application from the user's perspective, while the tasks would help break down the required functionality into smaller pieces of work that the development team could understand and manage.
+
+**Action:**
+
+I participated in the team's requirements-planning discussions and worked with the group to understand the different needs that GoClean would address. We used user stories to express functionality from the perspective of the people who would interact with the application. This helped us focus on what users needed rather than immediately concentrating on technical implementation.
+
+We also considered how larger requirements could be divided into smaller tasks. Breaking the work down made the project easier to understand and provided a clearer idea of the activities that would need to be completed during development.
+
+Through this process, I developed a better understanding of the relationship between user requirements and software functionality. I learned that user stories help developers understand the reason behind a feature, while tasks provide a more practical way of organising the work needed to implement it.
+
+**Result:**
+
+The user stories and tasks provided our team with a clearer understanding of the expected functionality of GoClean. They helped translate the project idea into manageable requirements and supported the preparation of our product backlog and sprint planning activities.
+
+**Reflection:**
+
+This activity taught me that understanding the user is an essential part of software development. A system can contain technically impressive features but still fail to solve the problem it was designed for if the developers do not understand the users' needs. I also learned that breaking requirements into smaller tasks makes project work easier to plan, assign and monitor. In future projects, I would place even greater emphasis on making user stories specific and ensuring that each one has clear acceptance criteria so that the development team can determine when a feature has been completed successfully.
+
 
 <a name="evidence-product-backlog"></a>
 
@@ -441,16 +479,31 @@ I learned that a team charter is not simply a document that needs to be complete
 [![GoClean product backlog](product-backlog.png)](product-backlog.png)
 
 <sub>👆 Click the screenshot to open it full size</sub>
+**Situation:**
 
-> **⭐ REFLECTION**
->
-> 🎬 **Situation** · GoClean had 24 tasks, from feasibility and marketing to testing and the final presentation, with no order.
->
-> 🎯 **Task** · Sort them on Trello so we knew what to build first.
->
-> 🛠️ **Action** · We went through every card as a team and ranked them by importance. Testing & Quality Assurance got its own card.
->
-> 🏆 **Result** · One clear list of work, so no time wasted on the wrong things.
+After identifying the requirements of GoClean, our team needed a structured way to organise all the functionality and work required for the project. We could not approach development by randomly choosing features to work on. We needed a central list that would help us understand what needed to be developed and provide an overview of the project's requirements.
+
+**Task:**
+
+My responsibility was to contribute to the creation and organisation of the product backlog. The backlog needed to capture the different features, requirements and tasks associated with GoClean. It also needed to provide the team with a reference point when deciding which activities should be prioritised and included in upcoming sprints.
+
+**Action:**
+
+I participated in the process of organising the project requirements into backlog items. Our team developed a product backlog containing approximately 24 tasks that represented the work required for the GoClean application.
+
+We used the backlog to break the overall project into smaller activities that could be understood and managed by the development team. This helped us see the different areas of work involved in the project rather than treating the application as one large development task.
+
+I also gained a better understanding of how a product backlog supports Agile development. It is not just a list of features; it is a planning tool that helps the team maintain visibility of outstanding work. I learned that backlog items need to be understandable and sufficiently detailed so that team members can identify what needs to be done.
+
+**Result:**
+
+The product backlog gave our team an organised overview of the work required for GoClean. Having approximately 24 tasks documented made it easier to identify the scope of the project and provided a foundation for dividing the work into smaller sprint backlogs.
+
+**Reflection:**
+
+Creating the product backlog helped me understand the importance of breaking a large software project into manageable pieces. Before this activity, it was easy to think about software development mainly in terms of the final application. However, the backlog showed me that successful development depends on identifying, organising and managing many smaller requirements.
+
+I also learned that a product backlog is not necessarily fixed. As a project progresses, the team may discover new requirements, clarify existing ones or adjust priorities. In future projects, I would ensure that backlog items are reviewed and refined regularly so that the team always has a clear understanding of what needs to be completed and why.
 
 <a name="sprint-backlog"></a>
 
@@ -490,32 +543,77 @@ I learned that a team charter is not simply a document that needs to be complete
 
 [▶️ Prefer video? Watch my sprint backlog walkthrough](sprint-backlog..mov)
 
-> **⭐ REFLECTION**
->
-> 🎬 **Situation** · With the backlog sorted, we had to decide what gets built and when.
->
-> 🎯 **Task** · Split the work into sprints, with every card assigned to people on the team.
->
-> 🛠️ **Action** · We built five sprints of four tasks each, from login screens all the way to deployment and launch.
->
-> 🏆 **Result** · A clear plan from start to finish, and as Tester (QA) I always knew what to check next.
+**Situation:**
+
+After developing the product backlog, our team needed to decide how to organise the work into smaller development periods. Having all the project requirements in one backlog was useful, but we also needed a practical way to manage what the team would focus on during each sprint. Without sprint planning, it would have been difficult to monitor progress and understand which tasks needed attention during each development period.
+
+**Task:**
+
+My responsibility was to participate in the Agile planning process and contribute to organising the project work into sprint backlogs. These backlogs needed to identify the tasks selected for each sprint and help the team maintain focus on the work planned for that period.
+
+**Action:**
+
+Our team divided the project work into five sprints, with approximately four tasks allocated to each sprint. This allowed us to approach development in smaller stages instead of attempting to complete everything at once.
+
+We used the sprint backlogs to organise and track the activities associated with each development period. The sprint boards provided a visual representation of the work and helped us understand how tasks were distributed across the different sprints.
+
+As a team member responsible for testing and quality assurance, I also recognised the importance of understanding what functionality was being worked on during each sprint. Having a clear view of the planned work made it easier to understand the features that would eventually need to be checked against the expected requirements.
+
+Through this activity, I learned how sprint planning connects the larger product backlog to the team's short-term development goals. I also gained an appreciation for the importance of realistic task allocation and maintaining visibility of the team's progress.
+
+**Result:**
+
+The five sprint backlogs provided our team with a structured approach to organising the GoClean project. Dividing the work into smaller sprint activities made the development process easier to follow and gave the team a clearer view of the tasks planned for each stage.
+
+**Reflection:**
+
+This experience helped me understand that Agile development is based on continuous planning, collaboration and progress monitoring. I learned that sprint backlogs are useful because they give the team a manageable set of goals to focus on rather than overwhelming members with the entire project scope.
+
+I also realised that planning alone does not guarantee successful completion. Team members need to communicate, update progress and raise challenges when tasks are delayed or requirements are unclear. In future projects, I would encourage more frequent sprint reviews and clearer progress updates so that the team can identify problems earlier and make adjustments before they affect the overall project.
 
 <a name="evidence-logbooks"></a>
 
 #### 📘 Agile Logbooks
 
-[📘 Open my logbooks on Google Drive](https://drive.google.com/drive/folders/1lRYqLL-zW9gr8fFGPc7kYIhSTNJ6K-1z?usp=sharing)
+**Evidence:**
 
-> **⭐ REFLECTION**
->
-> 🎬 **Situation** · Between 14 July and 7 August we worked to tight deadlines while juggling other modules.
->
-> 🎯 **Task** · Record my progress, goals and problems in a weekly Agile logbook.
->
-> 🛠️ **Action** · I filled in the logbook each week with what I finished and what blocked me.
->
-> 🏆 **Result** · I could see my own progress and where my time went, which made me better at planning my time.
+**Week 1: 21–24 July 2026**
 
+![Agile logbook week 1, page 1](images/agile-logbook-week-1-page-1.png)
+
+![Agile logbook week 1, page 2](images/agile-logbook-week-1-page-2.png)
+
+**Week 2: 28–31 July 2026**
+
+![Agile logbook week 2, page 1](images/agile-logbook-week-2-page-1.png)
+
+![Agile logbook week 2, page 2](images/agile-logbook-week-2-page-2.png)
+
+**Week 3: 4–7 August 2026**
+
+![Agile logbook week 3, page 1](images/agile-logbook-week-3-page-1.png)
+
+![Agile logbook week 3, page 2](images/agile-logbook-week-3-page-2.png)
+
+**Situation:**
+
+Throughout the GoClean project, our team needed to keep track of the work completed and maintain a record of our progress. In an Agile project, it is important to understand not only what the team plans to do but also what has actually been worked on. Without proper documentation, it becomes difficult to reflect on progress, identify challenges and understand how the project has developed over time.
+
+**Task:**
+
+My responsibility was to participate in the team's project activities and contribute to maintaining the Agile logbook documentation. The logbooks needed to provide a record of the team's activities during the project period and support our ability to monitor and reflect on the development process.
+
+**Action:**
+
+Our team maintained Agile logbooks covering the period from 14 July to 7 August. These records formed part of our project documentation and helped us keep track of the activities undertaken during the project.
+
+Through the logbook process, I learned the importance of documenting project work rather than relying only on memory or informal conversations. Maintaining records makes it easier to look back at what the team worked on, understand the development process and provide evidence of participation.
+
+I also recognised that documentation is an important part of teamwork. When information about activities and progress is recorded, team members have a clearer reference point and can better understand the overall progress of the project.
+
+**Result:**
+
+The Agile logbooks provided a documented record of our team's activities during the specified project period. They supported our project documentation and gave us an opportunity to reflect on the work carried out throughout the development process.
 
 <div align="center">
 
