@@ -490,36 +490,75 @@ This activity taught me that understanding the user is an essential part of soft
 
 #### 📊 Product Backlog
 
-[![GoClean product backlog](Product.mp4)](Product.mp4)
+<a name="evidence-product-backlog"></a>
 
-<sub>Watch the video/sub>
+#### 📊 Product Backlog
+
+The GoClean Product Backlog documents the features, requirements and activities identified by our team for the development of the laundry pickup and delivery application. It provided an organised overview of the work required and helped us identify the functionality that needed to be considered throughout the project.
+
+**Product Backlog Video Demonstration**
+
+The video below provides a walkthrough of the GoClean Product Backlog, showing the documented requirements and the way the project work was organised.
+
+<div style="width:100%; max-width:850px; margin:20px auto; text-align:center;">
+  <video controls preload="metadata" style="width:100%; height:auto; border-radius:10px; border:1px solid #ddd;">
+    <source src="Product.mp4" type="video/mp4">
+    Your browser does not support HTML video playback.
+    <a href="Product.mp4">Watch the Product Backlog video</a>
+  </video>
+  <p><em>Video: Walkthrough of the GoClean Product Backlog.</em></p>
+</div>
+
+[▶️ Open the Product Backlog video separately](Product.mp4)
+
+**⭐ STAR REFLECTION**
+
 **Situation:**
 
-After identifying the requirements of GoClean, our team needed a structured way to organise all the functionality and work required for the project. We could not approach development by randomly choosing features to work on. We needed a central list that would help us understand what needed to be developed and provide an overview of the project's requirements.
+After identifying the requirements of GoClean, our team needed a structured way to organise the functionality and activities required for the application. We could not approach development by randomly selecting features to work on. We needed a central document that would provide an overview of the project requirements and help the team understand the work involved in developing the system.
 
 **Task:**
 
-My responsibility was to contribute to the creation and organisation of the product backlog. The backlog needed to capture the different features, requirements and tasks associated with GoClean. It also needed to provide the team with a reference point when deciding which activities should be prioritised and included in upcoming sprints.
+My responsibility was to contribute to the organisation and documentation of the GoClean Product Backlog. The objective was to ensure that the identified requirements and development activities were recorded in a structured way. The backlog would also provide a reference for the team when deciding which activities should be prioritised and included in the upcoming sprints.
+
+As the Tester (QA), I also needed to understand the planned functionality so that I could recognise what the application was expected to do and consider how its features could be evaluated.
 
 **Action:**
 
-I participated in the process of organising the project requirements into backlog items. Our team developed a product backlog containing approximately 24 tasks that represented the work required for the GoClean application.
+I participated in the team's planning activities and contributed to organising the project requirements into backlog items. Our team developed a Product Backlog containing approximately 24 tasks representing the work identified for the GoClean application.
 
-We used the backlog to break the overall project into smaller activities that could be understood and managed by the development team. This helped us see the different areas of work involved in the project rather than treating the application as one large development task.
+We used the backlog to break the overall project into smaller activities that could be understood and managed by the development team. This helped us identify the different areas of work involved instead of treating the entire application as one large development task.
 
-I also gained a better understanding of how a product backlog supports Agile development. It is not just a list of features; it is a planning tool that helps the team maintain visibility of outstanding work. I learned that backlog items need to be understandable and sufficiently detailed so that team members can identify what needs to be done.
+I also considered the importance of making requirements understandable to all team members. A well-organised backlog allows developers to identify the work that needs to be completed, while also helping testers understand the functionality that should eventually be evaluated.
+
+Through this process, I developed a better understanding of how the Product Backlog connects requirements planning with the development process. I learned that it is not simply a list of tasks but an important planning reference that helps the team maintain visibility of outstanding work.
 
 **Result:**
 
-The product backlog gave our team an organised overview of the work required for GoClean. Having approximately 24 tasks documented made it easier to identify the scope of the project and provided a foundation for dividing the work into smaller sprint backlogs.
+The Product Backlog provided our team with an organised overview of the work required for GoClean. Having approximately 24 tasks documented helped us understand the scope of the project and provided a foundation for dividing the work into smaller sprint activities.
+
+It also helped me understand how individual development activities contribute towards the larger objective of delivering a functional laundry pickup and delivery application.
 
 **Reflection:**
 
-Creating the product backlog helped me understand the importance of breaking a large software project into manageable pieces. Before this activity, it was easy to think about software development mainly in terms of the final application. However, the backlog showed me that successful development depends on identifying, organising and managing many smaller requirements.
+Creating and working with the Product Backlog taught me the importance of planning before beginning software development. I learned that a large project becomes easier to manage when its requirements are identified, organised and divided into smaller activities.
 
-I also learned that a product backlog is not necessarily fixed. As a project progresses, the team may discover new requirements, clarify existing ones or adjust priorities. In future projects, I would ensure that backlog items are reviewed and refined regularly so that the team always has a clear understanding of what needs to be completed and why.
+I also realised that a Product Backlog is not necessarily a fixed document. Requirements can change as a project develops, and the team may need to review, clarify or reprioritise certain activities based on feedback and progress.
 
-<a name="sprint-backlog"></a>
+From a quality assurance perspective, I learned that understanding the backlog is important because testing should be connected to the requirements of the system. A tester needs to understand what a feature is intended to achieve before evaluating whether it behaves as expected.
+
+In future projects, I would encourage the team to review and refine backlog items regularly, provide clearer descriptions of expected functionality and establish acceptance criteria for important features. This would make the backlog more useful during development and provide a stronger foundation for testing.
+
+Overall, this activity strengthened my understanding of Agile planning, requirements organisation and the relationship between software development and quality assurance.
+
+**Evidence: Product Backlog**
+
+The following screenshot provides additional visual evidence of the GoClean Product Backlog and its documented development activities.
+
+![GoClean Product Backlog](product-backlog.png)
+
+*Figure 1: Screenshot of the GoClean Product Backlog.*
+
 
 #### 🏃 Sprint Backlog
 
